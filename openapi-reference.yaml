@@ -1133,7 +1133,7 @@ components:
           type: string
           format: date-time
           nullable: true
-          description: Present only on otp.carrier_receipt; when the carrier reported it.
+          description: Present only on otp.carrier_receipt. The time MyOTP received the carrier's report (UTC).
       required: [event, message_id, status, occurred_at]
       example:
         event: otp.delivered
